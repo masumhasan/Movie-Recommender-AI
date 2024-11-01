@@ -7,6 +7,8 @@ from pathlib import Path
 import streamlit_authenticator as stauth
 
 
+import utils.transport
+import utils.session
 def fetch_poster(movie_id):
     response = requests.get(
         'https://api.themoviedb.org/3/movie/{}?api_key=05f24270b79f2c782124c1ec4c01fc55&language=en-US'.format(
